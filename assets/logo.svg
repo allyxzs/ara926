@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="34" fill="#10231b"/>
+  <!-- fios -->
+  <path d="M52 84 C 22 66, 18 118, 34 168" fill="none" stroke="#c8543f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M84 52 C 52 28, 36 96, 58 176" fill="none" stroke="#e0a83c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M156 52 C 188 28, 204 96, 182 176" fill="none" stroke="#5b7fb8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M188 84 C 218 66, 222 118, 206 168" fill="none" stroke="#7a9e7e" stroke-width="5" stroke-linecap="round"/>
+  <!-- cabeça -->
+  <path d="M86 196 L86 158 C68 148 60 128 66 108 C72 82 94 68 120 68 C148 68 168 86 170 112
+           C171 124 177 132 172 140 L164 146 C168 155 162 163 154 164 L154 196 Z"
+        fill="#d9b48f" stroke="#8a6742" stroke-width="3"/>
+  <circle cx="150" cy="116" r="3.6" fill="#33241a"/>
+  <!-- capacete -->
+  <path d="M56 106 C60 58 88 32 120 32 C152 32 180 58 184 106 L166 106
+           C162 72 144 50 120 50 C96 50 78 72 74 106 Z"
+        fill="#31463b" stroke="#0d1711" stroke-width="3"/>
+  <path d="M66 80 C92 64 148 64 174 80" fill="none" stroke="#0d1711" stroke-width="6"/>
+  <path d="M56 106 L184 106" stroke="#e8c766" stroke-width="5"/>
+  <!-- eletrodos -->
+  <g fill="#e8c766" stroke="#7a5c00" stroke-width="2">
+    <circle cx="52" cy="84" r="8"/><circle cx="84" cy="52" r="8"/>
+    <circle cx="120" cy="40" r="8"/><circle cx="156" cy="52" r="8"/>
+    <circle cx="188" cy="84" r="8"/><circle cx="120" cy="76" r="7"/>
+  </g>
+  <!-- traço do osciloscópio na base -->
+  <rect x="34" y="198" width="172" height="30" rx="8" fill="#07120c" stroke="#2c5a44" stroke-width="2"/>
+  <polyline points="42,213 62,213 72,204 84,222 94,206 104,213 126,213 136,205 148,221 158,207 168,213 198,213"
+            fill="none" stroke="#57ff8a" stroke-width="3" stroke-linejoin="round"/>
+</svg>
